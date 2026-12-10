@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>TheSagaBegins</title>
+    <url>/posts/e7897756/</url>
+    <content><![CDATA[
+]]></content>
+  </entry>
+  <entry>
     <title>LaTeX 数学公式验证</title>
     <url>/posts/mathdemo01/</url>
     <content><![CDATA[<h2 id="行内公式">1. 行内公式</h2>
@@ -40,12 +46,6 @@ S &amp;= \sum_{i=1}^{n} i = \frac{n(n+1)}{2} \\
 <p>单个美元符号 $ 单独出现同样安全。</p>
 <p>环境变量 $PATH 与 $HOME 同理。</p>
 <p><strong>Pandoc 对 <code>$</code> 的空格是严格的</strong>：紧邻开启符或闭合符的空格会让公式失效（不会被报错，只是原样输出为文本）。所以 <code>$E = mc^2$</code> 是公式，而 <code>$E = mc^2 $</code> 不是 —— 写公式时注意别多打空格。</p>
-]]></content>
-  </entry>
-  <entry>
-    <title>TheSagaBegins</title>
-    <url>/posts/e7897756/</url>
-    <content><![CDATA[
 ]]></content>
   </entry>
 </search>
