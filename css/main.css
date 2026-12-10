@@ -1169,7 +1169,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #ff0f9f;
+  background: #ff1fd7;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
@@ -2242,6 +2242,13 @@ ul.breadcrumb li + li:last-child {
   color: #ccc;
   margin: auto;
 }
+mjx-container[jax="CHTML"][display="true"],
+.has-jax {
+  overflow: auto hidden;
+}
+mjx-container + br {
+  display: none;
+}
 .header {
   margin: 0 auto;
   position: relative;
@@ -2539,4 +2546,61 @@ ul.breadcrumb li + li:last-child {
 }
 .links-of-blogroll-item {
   padding: 0;
+}
+pre .token.comment,
+pre .token.prolog,
+pre .token.doctype,
+pre .token.cdata {
+  color: #8e908c;
+}
+pre .token.keyword,
+pre .token.atrule,
+pre .token.rule,
+pre .token.important {
+  color: #8959a8;
+}
+pre .token.string,
+pre .token.char,
+pre .token.attr-value,
+pre .token.regex {
+  color: #718c00;
+}
+pre .token.number,
+pre .token.boolean,
+pre .token.constant,
+pre .token.symbol,
+pre .token.unit {
+  color: #f5871f;
+}
+pre .token.function,
+pre .token.method {
+  color: #4271ae;
+}
+pre .token.class-name,
+pre .token.title,
+pre .token.namespace {
+  color: #3e999f;
+}
+pre .token.variable,
+pre .token.attr-name,
+pre .token.tag,
+pre .token.parameter,
+pre .token.property {
+  color: #c82829;
+}
+pre .token.inserted {
+  color: #718c00;
+}
+pre .token.deleted {
+  color: #c82829;
+}
+pre .token.meta,
+pre .token.meta .token.string {
+  color: #eab700;
+}
+pre .token.operator,
+pre .token.punctuation,
+pre .token.entity,
+pre .token.url {
+  color: #4d4d4c;
 }

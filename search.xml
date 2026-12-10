@@ -1,51 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>a</title>
-    <url>/posts/e8b7be43/</url>
-    <content><![CDATA[<p>3333333333333333333</p>
+    <title>LaTeX 数学公式验证</title>
+    <url>/posts/mathdemo01/</url>
+    <content><![CDATA[<h2 id="行内公式">1. 行内公式</h2>
+<p>质能方程 <span class="math inline">\(E = mc^2\)</span>，欧拉恒等式 <span class="math inline">\(e^{i\pi} + 1 = 0\)</span>，求和 <span class="math inline">\(\sum_{i=1}^{n} x_i\)</span>。</p>
+<p>带下标与分式的行内公式：<span class="math inline">\(\frac{a_1}{b_2}\)</span>、<span class="math inline">\(x_{i,j}^{(k)}\)</span>。这一行同时测试了 marked 会误判的下划线：<span class="math inline">\(a_1 = b_2\)</span> 与 <span class="math inline">\(a_3 = b_4\)</span>。</p>
+<p>中文与公式混排：设 <span class="math inline">\(f(x)\)</span> 是定义在 <span class="math inline">\(\mathbb{R}\)</span> 上的连续函数，则 <span class="math inline">\(\int_a^b f(x)\,dx\)</span> 存在。</p>
+<h2 id="块级公式">2. 块级公式</h2>
+<p>行间公式（display math）：</p>
+<p><span class="math display">\[\int_{0}^{\infty} e^{-x^2}\,dx = \frac{\sqrt{\pi}}{2}\]</span></p>
+<p>多行对齐环境：</p>
+<p><span class="math display">\[\begin{aligned}
+S &amp;= \sum_{i=1}^{n} i = \frac{n(n+1)}{2} \\
+  &amp;= \frac{n^2+n}{2}
+\end{aligned}\]</span></p>
+<p>带编号的公式环境：</p>
+<p><span class="math display">\[\begin{equation}
+\nabla \cdot \vec{E} = \frac{\rho}{\varepsilon_0}
+\end{equation}\]</span></p>
+<p>矩阵：</p>
+<p><span class="math display">\[A = \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\]</span></p>
+<h2 id="代码块确认-pandoc-接管后-prism-高亮仍然生效">3. 代码块（确认 Pandoc 接管后 Prism 高亮仍然生效）</h2>
+<pre class="language-python" data-language="python"><code class="language-python"><span class="token keyword">def</span> <span class="token function">fibonacci</span><span class="token punctuation">(</span>n<span class="token punctuation">:</span> <span class="token builtin">int</span><span class="token punctuation">)</span> <span class="token operator">-</span><span class="token operator">></span> <span class="token builtin">int</span><span class="token punctuation">:</span>
+    <span class="token triple-quoted-string string">"""斐波那契数列"""</span>
+    a<span class="token punctuation">,</span> b <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">,</span> <span class="token number">1</span>
+    <span class="token keyword">for</span> _ <span class="token keyword">in</span> <span class="token builtin">range</span><span class="token punctuation">(</span>n<span class="token punctuation">)</span><span class="token punctuation">:</span>
+        a<span class="token punctuation">,</span> b <span class="token operator">=</span> b<span class="token punctuation">,</span> a <span class="token operator">+</span> b
+    <span class="token keyword">return</span> a</code></pre>
+<pre class="language-cpp" data-language="cpp"><code class="language-cpp"><span class="token macro property"><span class="token directive-hash">#</span><span class="token directive keyword">include</span> <span class="token string">&lt;iostream></span></span>
+<span class="token keyword">int</span> <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>
+    std<span class="token double-colon punctuation">::</span>cout <span class="token operator">&lt;&lt;</span> <span class="token string">"Hello, 世界!"</span> <span class="token operator">&lt;&lt;</span> std<span class="token double-colon punctuation">::</span>endl<span class="token punctuation">;</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">&#125;</span></code></pre>
+<h2 id="边界情况">4. 边界情况</h2>
+<p>代码里的美元符号不应被当成公式：行内代码 <code>$not_math$</code>，以及代码块里的 <code>printf("$HOME")</code>。</p>
+<p>正文中的货币金额 $5 and $10 不应被误判为公式。</p>
+<p>单个美元符号 $ 单独出现同样安全。</p>
+<p>环境变量 $PATH 与 $HOME 同理。</p>
 ]]></content>
   </entry>
   <entry>
-    <title>Hello World</title>
-    <url>/posts/4a17b156/</url>
-    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<span id="more"></span>
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><pre class="line-numbers language-bash" data-language="bash"><code class="language-bash">$ hexo new <span class="token string">"My New Post"</span><span aria-hidden="true" class="line-numbers-rows"><span></span></span></code></pre>
-
-<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><pre class="line-numbers language-bash" data-language="bash"><code class="language-bash">$ hexo server<span aria-hidden="true" class="line-numbers-rows"><span></span></span></code></pre>
-
-<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><pre class="line-numbers language-bash" data-language="bash"><code class="language-bash">$ hexo generate<span aria-hidden="true" class="line-numbers-rows"><span></span></span></code></pre>
-
-<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><pre class="line-numbers language-bash" data-language="bash"><code class="language-bash">$ hexo deploy<span aria-hidden="true" class="line-numbers-rows"><span></span></span></code></pre>
-
-<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
-]]></content>
-      <categories>
-        <category>none</category>
-      </categories>
-      <tags>
-        <tag>new</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>sss</title>
-    <url>/posts/64e805a8/</url>
-    <content><![CDATA[]]></content>
-  </entry>
-  <entry>
-    <title>tst</title>
-    <url>/posts/ffc3868e/</url>
-    <content><![CDATA[<p>2323232323</p>
-]]></content>
-  </entry>
-  <entry>
-    <title>tst</title>
-    <url>/posts/ffc3868f/</url>
-    <content><![CDATA[<p>114514</p>
+    <title>TheSagaBegins</title>
+    <url>/posts/e7897756/</url>
+    <content><![CDATA[
 ]]></content>
   </entry>
 </search>
