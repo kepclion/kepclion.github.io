@@ -1194,7 +1194,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #4b71d1;
+  background: #22f194;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
@@ -2658,20 +2658,51 @@ pre.line-numbers .line-numbers-rows>span::before {
   padding-right: 0.8em;
   text-align: right;
 }
-body {
-  background: url("/img/bg.jpg") no-repeat center center fixed;
-  background-size: cover;
-  background-position: 50% 50%;
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.post-body,
+.posts-expand .post-meta,
+.site-title {
+  font-family: 'Inter', 'Noto Sans SC', sans-serif;
 }
-.content-wrap {
-  opacity: 0.9;
+pre,
+code,
+.code {
+  font-family: 'JetBrains Mono', 'Noto Sans SC', monospace;
+}
+body {
+  background-color: var(--body-bg-color);
+  background-image: linear-gradient(rgba(255,255,255,0.42), rgba(255,255,255,0.42)), url("../img/bg.jpg");
+  background-repeat: no-repeat, no-repeat;
+  background-position: center top, center top;
+  background-size: cover, cover;
+  background-attachment: fixed, fixed;
+}
+@media (max-width: 767px) {
+  body {
+    background-attachment: scroll, scroll;
+  }
+}
+.content-wrap,
+.sidebar-inner,
+.header-inner,
+.popup {
+  background-color: rgba(255,255,255,0.78);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(255,255,255,0.6);
 }
 .sidebar {
-  opacity: 0.9;
+  background: transparent;
 }
-.header-inner {
-  background: rgba(255,255,255,0.9);
+span.math:not(:has(mjx-container)) {
+  visibility: hidden;
 }
-.popup {
-  opacity: 0.9;
+html.math-fallback span.math {
+  visibility: visible;
 }

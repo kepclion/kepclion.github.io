@@ -46,6 +46,21 @@
     lang   : 'zh-CN'
   };
 </script>
+<!-- 自托管网页字体：不依赖访问者设备的本地字体，也不依赖第三方字体 CDN。
+     字体文件在 source/fonts/ 下，随站点一起部署到 GitHub Pages。
+     @font-face 的具体规则见 /css/fonts.css（由 scripts/fetch-webfonts.js 生成）。 -->
+<link rel="preload" href="/fonts/inter/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+
+<!-- MathJax 排版完成前，原始 LaTeX 源码是可见的，会有一两秒的「源码闪烁」。
+     下面这段脚本只是兜底：若 6 秒后 MathJax 仍未接管（CDN 被墙、加载失败等），
+     就把原始公式显示出来，避免内容一直不可见。
+     正常路径下样式表里的 span.math:not(:has(mjx-container)) 规则负责隐藏。 -->
+<script>
+  setTimeout(function () {
+    document.documentElement.classList.add('math-fallback');
+  }, 6000);
+</script>
 
   <title>LaTeX 数学公式验证 | NK' blogs</title>
   

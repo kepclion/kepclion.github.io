@@ -30,7 +30,7 @@
 <meta property="og:description" content="《辨佞》 \(\quad\quad\)昔有齐人晏子，行于市，见贩玉者以璞眩人。一商贾掷千金购之，剖之乃砺石也。贾怒诉于官，贩者辩曰：“玉在璞中，识者自明，何欺之有？”晏子喟然叹曰：“今之惑世者，皆善藏其伪于似真之中。昔楚王信张仪，割地六百里，终得诳语；吴王信勾践，纵虎归山，反遭噬脐。彼非愚也，利令智昏耳。”遂劝齐王立“三验法”：一验其行，二验其友，三验其久。王行之，果得贤士田穰苴。故曰：辨佞不在">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-12-10T08:37:03.000Z">
-<meta property="article:modified_time" content="2026-12-10T12:59:12.530Z">
+<meta property="article:modified_time" content="2026-12-10T13:01:57.393Z">
 <meta property="article:author" content="Nolan Kepler">
 <meta name="twitter:card" content="summary">
 
@@ -45,6 +45,21 @@
     isPost : false,
     lang   : 'zh-CN'
   };
+</script>
+<!-- 自托管网页字体：不依赖访问者设备的本地字体，也不依赖第三方字体 CDN。
+     字体文件在 source/fonts/ 下，随站点一起部署到 GitHub Pages。
+     @font-face 的具体规则见 /css/fonts.css（由 scripts/fetch-webfonts.js 生成）。 -->
+<link rel="preload" href="/fonts/inter/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+
+<!-- MathJax 排版完成前，原始 LaTeX 源码是可见的，会有一两秒的「源码闪烁」。
+     下面这段脚本只是兜底：若 6 秒后 MathJax 仍未接管（CDN 被墙、加载失败等），
+     就把原始公式显示出来，避免内容一直不可见。
+     正常路径下样式表里的 span.math:not(:has(mjx-container)) 规则负责隐藏。 -->
+<script>
+  setTimeout(function () {
+    document.documentElement.classList.add('math-fallback');
+  }, 6000);
 </script>
 
   <title>关于 | NK' blogs
