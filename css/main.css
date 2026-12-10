@@ -177,7 +177,7 @@ body {
 body {
   background: var(--body-bg-color);
   color: var(--text-color);
-  font-family: 'Noto Sans SC', "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
   font-size: 1em;
   line-height: 2;
 }
@@ -193,7 +193,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: 'Noto Sans SC', "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
   font-weight: bold;
   line-height: 1.5;
   margin: 20px 0 15px;
@@ -1010,7 +1010,7 @@ pre .javascript .function {
   color: var(--brand-hover-color);
 }
 .site-title {
-  font-family: 'Noto Sans SC', "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
   font-size: 1.375em;
   font-weight: normal;
   margin: 0;
@@ -1194,7 +1194,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #ffffd4;
+  background: #4b71d1;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
@@ -1535,7 +1535,7 @@ pre .javascript .function {
   }
 }
 .post-body {
-  font-family: 'Noto Sans SC', "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
   overflow-wrap: break-word;
   word-wrap: break-word;
 }
@@ -1833,7 +1833,7 @@ pre .javascript .function {
 }
 .posts-expand .post-meta {
   color: #999;
-  font-family: 'Noto Sans SC', "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
   font-size: 0.75em;
   margin: 3px 0 60px 0;
   text-align: center;
@@ -2631,7 +2631,7 @@ pre.line-numbers {
   padding-left: 3.8em;
   counter-reset: linenumber;
 }
-pre.line-numbers > code {
+pre.line-numbers>code {
   display: block;
   position: relative;
   white-space: inherit;
@@ -2648,13 +2648,30 @@ pre.line-numbers .line-numbers-rows {
   pointer-events: none;
   user-select: none;
 }
-pre.line-numbers .line-numbers-rows > span {
+pre.line-numbers .line-numbers-rows>span {
   display: block;
   counter-increment: linenumber;
 }
-pre.line-numbers .line-numbers-rows > span::before {
+pre.line-numbers .line-numbers-rows>span::before {
   content: counter(linenumber);
   display: block;
   padding-right: 0.8em;
   text-align: right;
+}
+body {
+  background: url("/img/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  background-position: 50% 50%;
+}
+.content-wrap {
+  opacity: 0.9;
+}
+.sidebar {
+  opacity: 0.9;
+}
+.header-inner {
+  background: rgba(255,255,255,0.9);
+}
+.popup {
+  opacity: 0.9;
 }
