@@ -1,0 +1,55 @@
+/* ---------------------------------------------------------------------------
+ * user.css — user overrides for the "minima" theme.
+ *
+ * The theme expects this file to exist (themes/minima/_config.yml ->
+ * `usercss: css/user.css`, rendered by layout.ejs). It was missing, so every
+ * generated page requested a non-existent /css/user.css.
+ *
+ * It is loaded last (after prism-dark.css / prism-line-numbers.css), so the
+ * rules below win over the bundled Prism stylesheets.
+ * ------------------------------------------------------------------------- */
+
+/* 1. Prism code blocks ----------------------------------------------------
+ *
+ * Hexo's built-in Prism highlighter renders the line numbers server-side and
+ * emits them as
+ *
+ *   <pre class="line-numbers language-x"><code class="language-x">
+ *     ...<span class="line-numbers-rows">…</span>
+ *   </code></pre>
+ *
+ * i.e. the row container is a child of <code>, not a sibling of it (which is
+ * what the upstream prism-line-numbers *client* plugin produces). The bundled
+ * prism-line-numbers.css offsets that container with `left: -3.8em` assuming
+ * it is positioned against <pre>; against <code> instead, the numbers land
+ * outside the <pre> box and get clipped by its `overflow: auto`.
+ *
+ * The two rules below give <code> a stable block-level box and widen the
+ * gutter to exactly match the -3.8em offset, so the counter column sits
+ * between the <pre> padding edge and the code column.
+ */
+pre[class*="language-"] > code[class*="language-"] {
+  display: block;
+}
+
+pre[class*="language-"].line-numbers {
+  padding-left: 3.8em;
+}
+
+/* 2. Inline code ----------------------------------------------------------
+ *
+ * Markdown inline code renders as a bare <code> with no language class, so it
+ * matches none of the bundled Prism selectors and was left unstyled. The
+ * theme only styles `li p code`, which misses inline code in ordinary
+ * paragraphs.
+ */
+:not(pre) > code {
+  background: #f2f2f2;
+  border-radius: 4px;
+  padding: 0.1em 0.3em;
+  font-size: 0.9em;
+}
+
+body.darkmode :not(pre) > code {
+  background: #3a3a3a;
+}
