@@ -52,18 +52,34 @@ S &amp;= \sum_{i=1}^{n} i = \frac{n(n+1)}{2} \\
 ]]></content>
   </entry>
   <entry>
-    <title>26.12.10 小记</title>
+    <title>26.12.11 小记</title>
     <url>/posts/9271ee57/</url>
-    <content><![CDATA[<ul>
-<li>近几节课的数分、高代、解几都没听明白，周六考完四级再整理一下笔记吧。</li>
-<li>《人智》有课程实践作业，我想打算借此机会把 C3 更新一下，内嵌 AI，辅助玩家游戏，不然游戏难度真的好大。</li>
-<li>今天是 12 月 11 日，明天就考四级了，翻译和作文还需要提升。</li>
-</ul>
-<center>
-分享今天听的一首歌
-</center>
-<p><iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=530 height=86 src="//music.163.com/outchain/player?type=2&id=3471436111&auto=0&height=66"></iframe></p>
-]]></content>
+    <content><![CDATA[<div class="hbe hbe-container" id="hexo-blog-encrypt"
+     data-hbe-format="5"
+     data-wpm="密码错误，请重试"
+     data-whm="密码错误，请重试"
+     data-salt="5a5dccafec93e0f2f51f2dad17838eb3b515d09b98d76834ff77a07530ff4edb"
+     data-nonce="2830fbfd1917c43e5c79e94d"
+     data-kdf-iterations="32768"
+     data-auto-save="true">
+  <script id="hbeData" type="hbeData">
+    48424535050301010f00080003000000ad11373b0d30eaf3ca86b865cdceffa528e7d464c027bdbc14e63e92a468c2b49a341e2feb4ee21bc48d976cb528f31d83d18853abf9bd8519da694b520392aeaadec6e5e5806426292934e246105fed3f5bfe08da0f317c7751c1b3f4350e1088b95a615e4744ce7c2f135a7640201c1437d1768ad25b3187e4e2c6934bede77afd8791279a9b9b875c7734e6ee565d385694f69f85b3ea4f5643fbbcb7593f9a326de6231f5a4953a36b606b63f8fb9e59380520d4e6e37995505fcc713cad1b0a9db59d8eddc48231488a3a08750e3d0417ddc9208741f5f6280c90b5994ecce175679a90e630416d4d7ff8686dae425374766384c987420e2d8ba9239f2acdb7b0b9675260b554018bd3e7d8f04540d9ba267de0b403978adb7ffd3d3678baa042105bb4e4b1b3e0ca2d884ffc129c0c4c7faaf03faa8f7fde0ea02268aeed2384f34b445449845a9b56151d2b6ff66f5ef1964c4f30b23472141bb3f94ba548a2d87593bec70eaeb7c94e3c6ec8730ede4a5c6297d399c73ae8c0bc7077dfc9d1fc55a4e277a0b084f8e6e44ec6ec9835f30d2457f374b8db327d0b23ef644904b8dd67739e7baa2acc10b6b356c2da2e7f109a2d37e47c4dc733a8b1aaa9b288faa8a87f36c64799a89d6df43a49e39cc409166dfe8685fb2264ba0db79dd9b0c8fd6dc63f30fdd3effc41fd8f564cd399bbe870118f6d64afc7874e886ec2847ab707772944a0121db7443eb264ac4da5f65a92dbf21e72de7a64e8efb1c869dae2f1d807473741809647316a39a71cf7af79cc9a34ccba2a870c2fddfdb16623aaebe7100d8cebca4ee3311ea7eb3b68b8341d320be2e6fb56642a266abd5f95554ebda4220aac0d72cd8b92af577c97df9424e6dd446ca9830d7d0252f685e2c41ba1bf597f146415d008152f1007e991a418339555fa94b7eb23c73cf82be55fdeb785957336de1b7be02e
+  </script>
+  <div class="hbe hbe-content">
+    <form id="hbeForm" class="hbe hbe-form">
+      <div class="hbe hbe-input hbe-input-default hbe-classic">
+        <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hbePass">
+        <label class="hbe hbe-input-label hbe-input-label-default" for="hbePass">
+          <span class="hbe hbe-input-label-content hbe-input-label-content-default">输入密码查看本文</span>
+        </label>
+        <span class="hbe-track" aria-hidden="true"></span>
+      </div>
+      <button class="hbe hbe-button" type="submit"><span class="hbe hbe-button-text">解密</span></button>
+      <div class="hbe hbe-error" role="alert"></div>
+    </form>
+  </div>
+</div>
+<script data-pjax src="/lib/hbe.f46a67b14d.js" integrity="sha384-0c1SlkNPXLuJipeTUj2X21b9zFEp1+1kf0wZ5ROUWmiRsDe6obFF8iYZbDxtDoqA" crossorigin="anonymous"></script><link href="/css/hbe.286b6ab0fd.css" rel="stylesheet" type="text/css" integrity="sha384-g56OQXsmR9psqAEaBdVv9V/BDO5ZAd+56RQJmw1Nfj5W4pPHWxHChzI7TRTzdwdq" crossorigin="anonymous">]]></content>
       <categories>
         <category>小记</category>
       </categories>
