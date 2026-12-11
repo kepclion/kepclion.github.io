@@ -1,20 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>TheSagaBegins</title>
-    <url>/posts/e7897756/</url>
-    <content><![CDATA[<p>征程之始。
-<blockquote><p>千里之行，始于足下。</p>
-<footer><strong>《老子》第六十四章</strong></footer></blockquote></p>
-]]></content>
-  </entry>
-  <entry>
     <title>LaTeX 数学公式验证</title>
     <url>/posts/mathdemo01/</url>
     <content><![CDATA[<h2 id="行内公式">1. 行内公式</h2>
 <p>质能方程 <span class="math inline">\(E = mc^2\)</span>，欧拉恒等式 <span class="math inline">\(e^{i\pi} + 1 = 0\)</span>，求和 <span class="math inline">\(\sum_{i=1}^{n} x_i\)</span>。</p>
-<p>带下标与分式的行内公式：<span class="math inline">\(\frac{a_1}{b_2}\)</span>、<span class="math inline">\(x_{i,j}^{(k)}\)</span>。这一行同时测试了 marked 会误判的下划线：<span class="math inline">\(a_1 = b_2\)</span> 与 <span class="math inline">\(a_3 = b_4\)</span>。</p>
-<p>中文与公式混排：设 <span class="math inline">\(f(x)\)</span> 是定义在 <span class="math inline">\(\mathbb{R}\)</span> 上的连续函数，则 <span class="math inline">\(\int_a^b f(x)\,dx\)</span> 存在。</p>
+<p>带下标与分式的行内公式：<span class="math inline">\(\frac{a_1}{b_2}\)</span>、<span class="math inline">\(x_{i,j}^{(k)}\)</span>。这一行同时测试了 marked 会误判的下划线：<span class="math inline">\(a_1 = b_2\)</span> 与 <span class="math inline">\(a_3 = b_4\)</span>。
+<span id="more"></span>
+中文与公式混排：设 <span class="math inline">\(f(x)\)</span> 是定义在 <span class="math inline">\(\mathbb{R}\)</span> 上的连续函数，则 <span class="math inline">\(\int_a^b f(x)\,dx\)</span> 存在。</p>
 <h2 id="块级公式">2. 块级公式</h2>
 <p>行间公式（display math）：</p>
 <p><span class="math display">\[\int_{0}^{\infty} e^{-x^2}\,dx = \frac{\sqrt{\pi}}{2}\]</span></p>
@@ -51,12 +44,31 @@ S &amp;= \sum_{i=1}^{n} i = \frac{n(n+1)}{2} \\
 ]]></content>
   </entry>
   <entry>
-    <title>first</title>
-    <url>/posts/9271ee57/</url>
-    <content><![CDATA[
+    <title>TheSagaBegins</title>
+    <url>/posts/e7897756/</url>
+    <content><![CDATA[<p>征程之始。
+<blockquote><p>千里之行，始于足下。</p>
+<footer><strong>《老子》第六十四章</strong></footer></blockquote></p>
 ]]></content>
+  </entry>
+  <entry>
+    <title>26.12.10 小记</title>
+    <url>/posts/9271ee57/</url>
+    <content><![CDATA[<ul>
+<li>近几节课的数分、高代、解几都没听明白，周六考完四级再整理一下笔记吧。</li>
+<li>《人智》有课程实践作业，我想打算借此机会把 C3 更新一下，内嵌 AI，辅助玩家游戏，不然游戏难度真的好大。</li>
+<li>今天是 12 月 11 日，明天就考四级了，翻译和作文还需要提升。</li>
+</ul>
+<center>
+分享今天听的一首歌
+</center>
+<p><iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=530 height=86 src="//music.163.com/outchain/player?type=2&id=3471436111&auto=0&height=66"></iframe></p>
+]]></content>
+      <categories>
+        <category>小记</category>
+      </categories>
       <tags>
-        <tag>a</tag>
+        <tag>Casual</tag>
       </tags>
   </entry>
 </search>
